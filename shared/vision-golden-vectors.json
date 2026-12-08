@@ -1,0 +1,725 @@
+{
+  "version": 4,
+  "description": "Shared cross-platform golden vectors for GestoCam OneEuroFilter, 21-landmark classification, scale/ROI normalization, and full multi-frame interaction sequences (TypeScript + Kotlin).",
+  "poseVectors": [
+    {
+      "name": "open_palm_neutral",
+      "primaryHandSide": "Izq.",
+      "landmarks": [
+        { "x": 0.50, "y": 0.70, "z": 0.0 },
+        { "x": 0.44, "y": 0.64, "z": 0.0 },
+        { "x": 0.40, "y": 0.58, "z": 0.0 },
+        { "x": 0.36, "y": 0.53, "z": 0.0 },
+        { "x": 0.32, "y": 0.48, "z": 0.0 },
+        { "x": 0.45, "y": 0.54, "z": 0.0 },
+        { "x": 0.445, "y": 0.45, "z": 0.0 },
+        { "x": 0.44, "y": 0.39, "z": 0.0 },
+        { "x": 0.435, "y": 0.33, "z": 0.0 },
+        { "x": 0.50, "y": 0.52, "z": 0.0 },
+        { "x": 0.50, "y": 0.43, "z": 0.0 },
+        { "x": 0.50, "y": 0.36, "z": 0.0 },
+        { "x": 0.50, "y": 0.30, "z": 0.0 },
+        { "x": 0.55, "y": 0.54, "z": 0.0 },
+        { "x": 0.555, "y": 0.45, "z": 0.0 },
+        { "x": 0.56, "y": 0.39, "z": 0.0 },
+        { "x": 0.565, "y": 0.33, "z": 0.0 },
+        { "x": 0.59, "y": 0.57, "z": 0.0 },
+        { "x": 0.60, "y": 0.50, "z": 0.0 },
+        { "x": 0.61, "y": 0.45, "z": 0.0 },
+        { "x": 0.62, "y": 0.40, "z": 0.0 }
+      ],
+      "expected": {
+        "staticPose": null,
+        "staticPoseLabel": "Palma neutra (lista)",
+        "isOpenPalmNeutral": true,
+        "isTwoFingersTogether": false,
+        "isFourFingersNoThumb": false,
+        "isOnlyIndexExtended": false,
+        "isTwoFingerWand": false,
+        "isPinched": false,
+        "minFingerCount": 4
+      }
+    },
+    {
+      "name": "fist_grab",
+      "primaryHandSide": "Der.",
+      "landmarks": [
+        { "x": 0.50, "y": 0.70, "z": 0.0 },
+        { "x": 0.45, "y": 0.64, "z": 0.0 },
+        { "x": 0.41, "y": 0.58, "z": 0.0 },
+        { "x": 0.49, "y": 0.54, "z": 0.0 },
+        { "x": 0.54, "y": 0.53, "z": 0.0 },
+        { "x": 0.44, "y": 0.50, "z": 0.0 },
+        { "x": 0.44, "y": 0.45, "z": 0.0 },
+        { "x": 0.44, "y": 0.52, "z": 0.0 },
+        { "x": 0.44, "y": 0.57, "z": 0.0 },
+        { "x": 0.50, "y": 0.49, "z": 0.0 },
+        { "x": 0.50, "y": 0.44, "z": 0.0 },
+        { "x": 0.50, "y": 0.51, "z": 0.0 },
+        { "x": 0.50, "y": 0.56, "z": 0.0 },
+        { "x": 0.56, "y": 0.50, "z": 0.0 },
+        { "x": 0.56, "y": 0.45, "z": 0.0 },
+        { "x": 0.56, "y": 0.52, "z": 0.0 },
+        { "x": 0.56, "y": 0.57, "z": 0.0 },
+        { "x": 0.61, "y": 0.52, "z": 0.0 },
+        { "x": 0.61, "y": 0.48, "z": 0.0 },
+        { "x": 0.61, "y": 0.54, "z": 0.0 },
+        { "x": 0.61, "y": 0.58, "z": 0.0 }
+      ],
+      "expected": {
+        "staticPose": "FIST_GRAB",
+        "staticPoseLabel": "Puño cerrado",
+        "isOpenPalmNeutral": false,
+        "isTwoFingersTogether": false,
+        "isFourFingersNoThumb": false,
+        "isOnlyIndexExtended": false,
+        "isTwoFingerWand": false,
+        "isPinched": false,
+        "exactFingerCount": 0
+      }
+    },
+    {
+      "name": "two_fingers_together",
+      "primaryHandSide": "Der.",
+      "landmarks": [
+        { "x": 0.50, "y": 0.70, "z": 0.0 },
+        { "x": 0.45, "y": 0.64, "z": 0.0 },
+        { "x": 0.41, "y": 0.58, "z": 0.0 },
+        { "x": 0.49, "y": 0.54, "z": 0.0 },
+        { "x": 0.54, "y": 0.53, "z": 0.0 },
+        { "x": 0.45, "y": 0.50, "z": 0.0 },
+        { "x": 0.445, "y": 0.45, "z": 0.0 },
+        { "x": 0.44, "y": 0.39, "z": 0.0 },
+        { "x": 0.435, "y": 0.33, "z": 0.0 },
+        { "x": 0.50, "y": 0.49, "z": 0.0 },
+        { "x": 0.50, "y": 0.43, "z": 0.0 },
+        { "x": 0.50, "y": 0.36, "z": 0.0 },
+        { "x": 0.50, "y": 0.30, "z": 0.0 },
+        { "x": 0.56, "y": 0.50, "z": 0.0 },
+        { "x": 0.56, "y": 0.45, "z": 0.0 },
+        { "x": 0.56, "y": 0.52, "z": 0.0 },
+        { "x": 0.56, "y": 0.57, "z": 0.0 },
+        { "x": 0.61, "y": 0.52, "z": 0.0 },
+        { "x": 0.61, "y": 0.48, "z": 0.0 },
+        { "x": 0.61, "y": 0.54, "z": 0.0 },
+        { "x": 0.61, "y": 0.58, "z": 0.0 }
+      ],
+      "expected": {
+        "staticPose": null,
+        "staticPoseLabel": "Dos dedos juntos",
+        "isOpenPalmNeutral": false,
+        "isTwoFingersTogether": true,
+        "isFourFingersNoThumb": false,
+        "isOnlyIndexExtended": false,
+        "isTwoFingerWand": true,
+        "isPinched": false
+      }
+    },
+    {
+      "name": "four_fingers_no_thumb",
+      "primaryHandSide": "Der.",
+      "landmarks": [
+        { "x": 0.50, "y": 0.70, "z": 0.0 },
+        { "x": 0.45, "y": 0.64, "z": 0.0 },
+        { "x": 0.41, "y": 0.58, "z": 0.0 },
+        { "x": 0.49, "y": 0.54, "z": 0.0 },
+        { "x": 0.54, "y": 0.53, "z": 0.0 },
+        { "x": 0.45, "y": 0.54, "z": 0.0 },
+        { "x": 0.445, "y": 0.45, "z": 0.0 },
+        { "x": 0.44, "y": 0.39, "z": 0.0 },
+        { "x": 0.435, "y": 0.33, "z": 0.0 },
+        { "x": 0.50, "y": 0.52, "z": 0.0 },
+        { "x": 0.50, "y": 0.43, "z": 0.0 },
+        { "x": 0.50, "y": 0.36, "z": 0.0 },
+        { "x": 0.50, "y": 0.30, "z": 0.0 },
+        { "x": 0.55, "y": 0.54, "z": 0.0 },
+        { "x": 0.555, "y": 0.45, "z": 0.0 },
+        { "x": 0.56, "y": 0.39, "z": 0.0 },
+        { "x": 0.565, "y": 0.33, "z": 0.0 },
+        { "x": 0.59, "y": 0.57, "z": 0.0 },
+        { "x": 0.60, "y": 0.50, "z": 0.0 },
+        { "x": 0.61, "y": 0.45, "z": 0.0 },
+        { "x": 0.62, "y": 0.40, "z": 0.0 }
+      ],
+      "expected": {
+        "staticPose": null,
+        "staticPoseLabel": "Cuatro dedos (← →)",
+        "isOpenPalmNeutral": false,
+        "isTwoFingersTogether": false,
+        "isFourFingersNoThumb": true,
+        "isOnlyIndexExtended": false,
+        "isTwoFingerWand": false,
+        "isPinched": false,
+        "exactFingerCount": 4
+      }
+    },
+    {
+      "name": "peace_v",
+      "primaryHandSide": "Der.",
+      "landmarks": [
+        { "x": 0.50, "y": 0.70, "z": 0.0 },
+        { "x": 0.45, "y": 0.64, "z": 0.0 },
+        { "x": 0.41, "y": 0.58, "z": 0.0 },
+        { "x": 0.49, "y": 0.54, "z": 0.0 },
+        { "x": 0.54, "y": 0.53, "z": 0.0 },
+        { "x": 0.45, "y": 0.50, "z": 0.0 },
+        { "x": 0.42, "y": 0.44, "z": 0.0 },
+        { "x": 0.39, "y": 0.37, "z": 0.0 },
+        { "x": 0.36, "y": 0.30, "z": 0.0 },
+        { "x": 0.50, "y": 0.49, "z": 0.0 },
+        { "x": 0.52, "y": 0.43, "z": 0.0 },
+        { "x": 0.55, "y": 0.36, "z": 0.0 },
+        { "x": 0.58, "y": 0.29, "z": 0.0 },
+        { "x": 0.56, "y": 0.50, "z": 0.0 },
+        { "x": 0.56, "y": 0.45, "z": 0.0 },
+        { "x": 0.56, "y": 0.52, "z": 0.0 },
+        { "x": 0.56, "y": 0.57, "z": 0.0 },
+        { "x": 0.61, "y": 0.52, "z": 0.0 },
+        { "x": 0.61, "y": 0.48, "z": 0.0 },
+        { "x": 0.61, "y": 0.54, "z": 0.0 },
+        { "x": 0.61, "y": 0.58, "z": 0.0 }
+      ],
+      "expected": {
+        "staticPose": "PEACE_V",
+        "staticPoseLabel": "Dos dedos (V)",
+        "isOpenPalmNeutral": false,
+        "isTwoFingersTogether": false,
+        "isFourFingersNoThumb": false,
+        "isOnlyIndexExtended": false,
+        "isTwoFingerWand": true,
+        "isPinched": false
+      }
+    },
+    {
+      "name": "three_fingers",
+      "primaryHandSide": "Der.",
+      "landmarks": [
+        { "x": 0.50, "y": 0.70, "z": 0.0 },
+        { "x": 0.45, "y": 0.64, "z": 0.0 },
+        { "x": 0.41, "y": 0.58, "z": 0.0 },
+        { "x": 0.49, "y": 0.54, "z": 0.0 },
+        { "x": 0.54, "y": 0.53, "z": 0.0 },
+        { "x": 0.45, "y": 0.50, "z": 0.0 },
+        { "x": 0.445, "y": 0.45, "z": 0.0 },
+        { "x": 0.44, "y": 0.39, "z": 0.0 },
+        { "x": 0.435, "y": 0.33, "z": 0.0 },
+        { "x": 0.50, "y": 0.49, "z": 0.0 },
+        { "x": 0.50, "y": 0.43, "z": 0.0 },
+        { "x": 0.50, "y": 0.36, "z": 0.0 },
+        { "x": 0.50, "y": 0.30, "z": 0.0 },
+        { "x": 0.55, "y": 0.50, "z": 0.0 },
+        { "x": 0.555, "y": 0.45, "z": 0.0 },
+        { "x": 0.56, "y": 0.39, "z": 0.0 },
+        { "x": 0.565, "y": 0.33, "z": 0.0 },
+        { "x": 0.61, "y": 0.52, "z": 0.0 },
+        { "x": 0.61, "y": 0.48, "z": 0.0 },
+        { "x": 0.61, "y": 0.54, "z": 0.0 },
+        { "x": 0.61, "y": 0.58, "z": 0.0 }
+      ],
+      "expected": {
+        "staticPose": "THREE_FINGERS",
+        "staticPoseLabel": "Tres dedos",
+        "isOpenPalmNeutral": false,
+        "isTwoFingersTogether": false,
+        "isFourFingersNoThumb": false,
+        "isOnlyIndexExtended": false,
+        "isTwoFingerWand": false,
+        "isPinched": false
+      }
+    },
+    {
+      "name": "only_index_wand",
+      "primaryHandSide": "Der.",
+      "landmarks": [
+        { "x": 0.50, "y": 0.70, "z": 0.0 },
+        { "x": 0.45, "y": 0.64, "z": 0.0 },
+        { "x": 0.41, "y": 0.58, "z": 0.0 },
+        { "x": 0.49, "y": 0.54, "z": 0.0 },
+        { "x": 0.54, "y": 0.53, "z": 0.0 },
+        { "x": 0.45, "y": 0.50, "z": 0.0 },
+        { "x": 0.445, "y": 0.45, "z": 0.0 },
+        { "x": 0.44, "y": 0.39, "z": 0.0 },
+        { "x": 0.435, "y": 0.33, "z": 0.0 },
+        { "x": 0.50, "y": 0.49, "z": 0.0 },
+        { "x": 0.50, "y": 0.44, "z": 0.0 },
+        { "x": 0.50, "y": 0.51, "z": 0.0 },
+        { "x": 0.50, "y": 0.56, "z": 0.0 },
+        { "x": 0.56, "y": 0.50, "z": 0.0 },
+        { "x": 0.56, "y": 0.45, "z": 0.0 },
+        { "x": 0.56, "y": 0.52, "z": 0.0 },
+        { "x": 0.56, "y": 0.57, "z": 0.0 },
+        { "x": 0.61, "y": 0.52, "z": 0.0 },
+        { "x": 0.61, "y": 0.48, "z": 0.0 },
+        { "x": 0.61, "y": 0.54, "z": 0.0 },
+        { "x": 0.61, "y": 0.58, "z": 0.0 }
+      ],
+      "expected": {
+        "staticPose": null,
+        "staticPoseLabel": "Índice (varita)",
+        "isOpenPalmNeutral": false,
+        "isTwoFingersTogether": false,
+        "isFourFingersNoThumb": false,
+        "isOnlyIndexExtended": true,
+        "isTwoFingerWand": false,
+        "isPinched": false
+      }
+    }
+  ],
+  "kinematicsVectors": {
+    "swipeRightSamples": [
+      { "x": 0.20, "y": 0.50, "nowMs": 100 },
+      { "x": 0.42, "y": 0.50, "nowMs": 180 },
+      { "x": 0.65, "y": 0.50, "nowMs": 260 }
+    ],
+    "reboundLeftSamples": [
+      { "x": 0.64, "y": 0.50, "nowMs": 360 },
+      { "x": 0.42, "y": 0.50, "nowMs": 440 },
+      { "x": 0.18, "y": 0.50, "nowMs": 520 }
+    ]
+  },
+  "scaleVectors": [
+    { "name": "portrait_720x1280_mid", "palmSpan": 0.18, "frameWidth": 720, "frameHeight": 1280, "expectedScale": 0.35 },
+    { "name": "portrait_720x1280_far_clamped", "palmSpan": 0.08, "frameWidth": 720, "frameHeight": 1280, "expectedScale": 0.20 },
+    { "name": "portrait_720x1280_near_clamped", "palmSpan": 0.30, "frameWidth": 720, "frameHeight": 1280, "expectedScale": 0.43 },
+    { "name": "landscape_4_3_mid", "palmSpan": 0.18, "frameWidth": 640, "frameHeight": 480, "expectedScale": 0.303109 },
+    { "name": "landscape_16_9_mid", "palmSpan": 0.18, "frameWidth": 1280, "frameHeight": 720, "expectedScale": 0.2625 },
+    { "name": "landscape_16_9_near", "palmSpan": 0.28, "frameWidth": 1280, "frameHeight": 720, "expectedScale": 0.408333 },
+    { "name": "unknown_dims", "palmSpan": 0.18, "frameWidth": 0, "frameHeight": 0, "expectedScale": 0.35 }
+  ],
+  "wandRoiVectors": [
+    {
+      "name": "portrait_center",
+      "rawX": 0.50,
+      "rawY": 0.48,
+      "frameAspectRatio": 0.75,
+      "viewportAspectRatio": 0.5625,
+      "expectedScreenX": 0.50,
+      "expectedScreenY": 0.50,
+      "tolerance": 0.002
+    },
+    {
+      "name": "landscape_center",
+      "rawX": 0.50,
+      "rawY": 0.48,
+      "frameAspectRatio": 1.777778,
+      "viewportAspectRatio": 1.777778,
+      "expectedScreenX": 0.50,
+      "expectedScreenY": 0.50,
+      "tolerance": 0.002
+    },
+    {
+      "name": "landscape_offset_quadrant",
+      "rawX": 0.60875,
+      "rawY": 0.65,
+      "frameAspectRatio": 1.777778,
+      "viewportAspectRatio": 1.777778,
+      "expectedScreenX": 0.7425,
+      "expectedScreenY": 0.7425,
+      "tolerance": 0.002
+    },
+    {
+      "name": "top_left_corner_clamped",
+      "rawX": 0.10,
+      "rawY": 0.10,
+      "frameAspectRatio": 1.0,
+      "viewportAspectRatio": 1.0,
+      "expectedScreenX": 0.015,
+      "expectedScreenY": 0.015,
+      "tolerance": 0.002
+    }
+  ],
+  "sequenceVectors": [
+    {
+      "name": "wand_quick_click_and_dwell",
+      "config": {
+        "wandPointerMode": "AUTO_WAND",
+        "frameWidth": 640,
+        "frameHeight": 480,
+        "viewportWidth": 1280,
+        "viewportHeight": 720,
+        "sensitivity": 0.55,
+        "cooldownMs": 550,
+        "holdDurationMs": 340
+      },
+      "steps": [
+        { "nowMs": 1000, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.50, "indexTipY": 0.45, "indexMcpX": 0.50, "indexMcpY": 0.56, "middleMcpX": 0.54, "middleMcpY": 0.56, "speed": 0.10 },
+        { "nowMs": 1320, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.50, "indexTipY": 0.45, "indexMcpX": 0.50, "indexMcpY": 0.56, "middleMcpX": 0.54, "middleMcpY": 0.56, "speed": 0.10 },
+        { "nowMs": 1400, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 2, "staticPose": "PEACE_V", "isTwoFingerWand": true, "isThumbExtended": false, "indexTipX": 0.56, "indexTipY": 0.50, "indexMcpX": 0.50, "indexMcpY": 0.56, "middleMcpX": 0.54, "middleMcpY": 0.56, "speed": 0.10 },
+        { "nowMs": 1460, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.50, "indexTipY": 0.45, "indexMcpX": 0.50, "indexMcpY": 0.56, "middleMcpX": 0.54, "middleMcpY": 0.56, "speed": 0.10 },
+        { "nowMs": 1700, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 2, "staticPose": "PEACE_V", "isTwoFingerWand": true, "isThumbExtended": false, "indexTipX": 0.50, "indexTipY": 0.45, "indexMcpX": 0.50, "indexMcpY": 0.56, "middleMcpX": 0.54, "middleMcpY": 0.56, "speed": 0.08 },
+        { "nowMs": 1830, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 2, "staticPose": "PEACE_V", "isTwoFingerWand": true, "isThumbExtended": false, "indexTipX": 0.50, "indexTipY": 0.45, "indexMcpX": 0.50, "indexMcpY": 0.56, "middleMcpX": 0.54, "middleMcpY": 0.56, "speed": 0.08 },
+        { "nowMs": 1910, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 2, "staticPose": "PEACE_V", "isTwoFingerWand": true, "isThumbExtended": false, "indexTipX": 0.50, "indexTipY": 0.45, "indexMcpX": 0.50, "indexMcpY": 0.56, "middleMcpX": 0.54, "middleMcpY": 0.56, "speed": 0.08 },
+        { "nowMs": 2050, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.50, "indexTipY": 0.45, "indexMcpX": 0.50, "indexMcpY": 0.56, "middleMcpX": 0.54, "middleMcpY": 0.56, "speed": 0.08 },
+        { "nowMs": 2600, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 0, "staticPose": "FIST_GRAB", "indexTipX": 0.50, "indexTipY": 0.52, "indexMcpX": 0.50, "indexMcpY": 0.56, "middleMcpX": 0.54, "middleMcpY": 0.56, "speed": 0.05 },
+        { "nowMs": 3620, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 0, "staticPose": "FIST_GRAB", "indexTipX": 0.50, "indexTipY": 0.52, "indexMcpX": 0.50, "indexMcpY": 0.56, "middleMcpX": 0.54, "middleMcpY": 0.56, "speed": 0.05 },
+        { "nowMs": 4000, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 0, "staticPose": "FIST_GRAB", "indexTipX": 0.50, "indexTipY": 0.52, "indexMcpX": 0.50, "indexMcpY": 0.56, "middleMcpX": 0.54, "middleMcpY": 0.56, "speed": 0.05 }
+      ],
+      "expected": {
+        "gestures": ["FIST_GRAB"],
+        "clicksCount": 2,
+        "dragPhases": [],
+        "finalIsWandActive": false,
+        "finalIsWandDragging": false
+      }
+    },
+    {
+      "name": "wand_thumb_glitch_tolerance",
+      "config": {
+        "wandPointerMode": "ALWAYS_ON",
+        "frameWidth": 640,
+        "frameHeight": 480,
+        "viewportWidth": 1280,
+        "viewportHeight": 720,
+        "sensitivity": 0.55,
+        "cooldownMs": 550,
+        "holdDurationMs": 340
+      },
+      "steps": [
+        { "nowMs": 1000, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.50, "indexTipY": 0.48, "indexMcpX": 0.50, "indexMcpY": 0.58, "middleMcpX": 0.54, "middleMcpY": 0.58, "speed": 0.05 },
+        { "nowMs": 1120, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.50, "indexTipY": 0.48, "indexMcpX": 0.50, "indexMcpY": 0.58, "middleMcpX": 0.54, "middleMcpY": 0.58, "speed": 0.05 },
+        { "nowMs": 1200, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 3, "isTwoFingerWand": true, "isThumbExtended": true, "indexTipX": 0.50, "indexTipY": 0.48, "indexMcpX": 0.50, "indexMcpY": 0.58, "middleMcpX": 0.54, "middleMcpY": 0.58, "speed": 0.05 },
+        { "nowMs": 1216, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 2, "isTwoFingerWand": true, "isThumbExtended": false, "indexTipX": 0.50, "indexTipY": 0.48, "indexMcpX": 0.50, "indexMcpY": 0.58, "middleMcpX": 0.54, "middleMcpY": 0.58, "speed": 0.05 },
+        { "nowMs": 1240, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.50, "indexTipY": 0.48, "indexMcpX": 0.50, "indexMcpY": 0.58, "middleMcpX": 0.54, "middleMcpY": 0.58, "speed": 0.05 }
+      ],
+      "expected": {
+        "gestures": [],
+        "clicksCount": 1,
+        "dragPhases": [],
+        "finalIsWandActive": true,
+        "finalIsWandDragging": false
+      }
+    },
+    {
+      "name": "wand_fast_sweep_blur_debounce",
+      "config": {
+        "wandPointerMode": "ALWAYS_ON",
+        "frameWidth": 640,
+        "frameHeight": 480,
+        "viewportWidth": 1280,
+        "viewportHeight": 720,
+        "sensitivity": 0.55,
+        "cooldownMs": 550,
+        "holdDurationMs": 340
+      },
+      "steps": [
+        { "nowMs": 1000, "smoothX": 0.25, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.25, "indexTipY": 0.48, "indexMcpX": 0.30, "indexMcpY": 0.58, "middleMcpX": 0.34, "middleMcpY": 0.58, "speed": 0.10 },
+        { "nowMs": 1100, "smoothX": 0.25, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.25, "indexTipY": 0.48, "indexMcpX": 0.30, "indexMcpY": 0.58, "middleMcpX": 0.34, "middleMcpY": 0.58, "speed": 0.10 },
+        { "nowMs": 1116, "smoothX": 0.36, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.36, "indexTipY": 0.48, "indexMcpX": 0.36, "indexMcpY": 0.58, "middleMcpX": 0.40, "middleMcpY": 0.58, "speed": 0.20 },
+        { "nowMs": 1132, "smoothX": 0.48, "smoothY": 0.50, "fingerCount": 2, "isTwoFingerWand": true, "isThumbExtended": false, "indexTipX": 0.48, "indexTipY": 0.48, "indexMcpX": 0.45, "indexMcpY": 0.58, "middleMcpX": 0.49, "middleMcpY": 0.58, "speed": 0.35 },
+        { "nowMs": 1152, "smoothX": 0.65, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.65, "indexTipY": 0.48, "indexMcpX": 0.62, "indexMcpY": 0.58, "middleMcpX": 0.66, "middleMcpY": 0.58, "speed": 0.05 },
+        { "nowMs": 1176, "smoothX": 0.65, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.65, "indexTipY": 0.48, "indexMcpX": 0.62, "indexMcpY": 0.58, "middleMcpX": 0.66, "middleMcpY": 0.58, "speed": 0.04 },
+        { "nowMs": 1200, "smoothX": 0.65, "smoothY": 0.50, "fingerCount": 2, "isTwoFingerWand": true, "isThumbExtended": false, "indexTipX": 0.65, "indexTipY": 0.48, "indexMcpX": 0.62, "indexMcpY": 0.58, "middleMcpX": 0.66, "middleMcpY": 0.58, "speed": 0.04 },
+        { "nowMs": 1240, "smoothX": 0.65, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.65, "indexTipY": 0.48, "indexMcpX": 0.62, "indexMcpY": 0.58, "middleMcpX": 0.66, "middleMcpY": 0.58, "speed": 0.04 }
+      ],
+      "expected": {
+        "gestures": [],
+        "clicksCount": 1,
+        "dragPhases": [],
+        "finalIsWandActive": true,
+        "finalIsWandDragging": false
+      }
+    },
+    {
+      "name": "open_palm_drag_lifecycle_with_recoil",
+      "config": {
+        "wandPointerMode": "ALWAYS_ON",
+        "frameWidth": 640,
+        "frameHeight": 480,
+        "viewportWidth": 1280,
+        "viewportHeight": 720,
+        "sensitivity": 0.55,
+        "cooldownMs": 550,
+        "holdDurationMs": 340
+      },
+      "steps": [
+        { "nowMs": 900, "smoothX": 0.72, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.72, "indexTipY": 0.45, "indexMcpX": 0.72, "indexMcpY": 0.56, "middleMcpX": 0.76, "middleMcpY": 0.56, "speed": 0.08 },
+        { "nowMs": 1020, "smoothX": 0.72, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.72, "indexTipY": 0.45, "indexMcpX": 0.72, "indexMcpY": 0.56, "middleMcpX": 0.76, "middleMcpY": 0.56, "speed": 0.08 },
+        { "nowMs": 1060, "smoothX": 0.72, "smoothY": 0.50, "fingerCount": 5, "isThumbExtended": true, "isOpenPalmNeutral": true, "indexTipX": 0.72, "indexTipY": 0.45, "indexMcpX": 0.72, "indexMcpY": 0.56, "middleMcpX": 0.76, "middleMcpY": 0.56, "speed": 0.08 },
+        { "nowMs": 1115, "smoothX": 0.72, "smoothY": 0.50, "fingerCount": 5, "isThumbExtended": true, "isOpenPalmNeutral": true, "indexTipX": 0.72, "indexTipY": 0.45, "indexMcpX": 0.72, "indexMcpY": 0.56, "middleMcpX": 0.76, "middleMcpY": 0.56, "speed": 0.08 },
+        { "nowMs": 1160, "smoothX": 0.36, "smoothY": 0.50, "fingerCount": 5, "isThumbExtended": true, "isOpenPalmNeutral": true, "indexTipX": 0.36, "indexTipY": 0.45, "indexMcpX": 0.36, "indexMcpY": 0.56, "middleMcpX": 0.40, "middleMcpY": 0.56, "speed": 1.40 },
+        { "nowMs": 1210, "smoothX": 0.58, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.36, "indexTipY": 0.45, "indexMcpX": 0.58, "indexMcpY": 0.56, "middleMcpX": 0.62, "middleMcpY": 0.56, "speed": 0.25 },
+        { "nowMs": 1270, "smoothX": 0.60, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.36, "indexTipY": 0.45, "indexMcpX": 0.60, "indexMcpY": 0.56, "middleMcpX": 0.64, "middleMcpY": 0.56, "speed": 0.10 }
+      ],
+      "expected": {
+        "gestures": [],
+        "clicksCount": 0,
+        "dragPhases": ["start", "move", "move", "end"],
+        "finalIsWandActive": true,
+        "finalIsWandDragging": false
+      }
+    },
+    {
+      "name": "false_positive_neutral_palm_and_vertical_lift",
+      "config": {
+        "wandPointerMode": "OFF",
+        "frameWidth": 1280,
+        "frameHeight": 720,
+        "viewportWidth": 1280,
+        "viewportHeight": 720,
+        "sensitivity": 0.55,
+        "cooldownMs": 550,
+        "holdDurationMs": 340
+      },
+      "steps": [
+        { "nowMs": 1000, "smoothX": 0.20, "smoothY": 0.50, "fingerCount": 5, "isOpenPalmNeutral": true },
+        { "nowMs": 1260, "smoothX": 0.20, "smoothY": 0.50, "fingerCount": 5, "isOpenPalmNeutral": true },
+        { "nowMs": 1800, "smoothX": 0.20, "smoothY": 0.50, "fingerCount": 5, "isOpenPalmNeutral": true },
+        { "nowMs": 1880, "smoothX": 0.52, "smoothY": 0.50, "fingerCount": 5, "isOpenPalmNeutral": true },
+        { "nowMs": 1960, "smoothX": 0.85, "smoothY": 0.50, "fingerCount": 5, "isOpenPalmNeutral": true },
+        { "nowMs": 2100, "smoothX": 0.20, "smoothY": 0.50, "fingerCount": 2, "isTwoFingersTogether": true, "twoFingerCenterX": 0.20, "twoFingerCenterY": 0.50 },
+        { "nowMs": 2180, "smoothX": 0.52, "smoothY": 0.50, "fingerCount": 2, "isTwoFingersTogether": true, "twoFingerCenterX": 0.52, "twoFingerCenterY": 0.50 },
+        { "nowMs": 2260, "smoothX": 0.84, "smoothY": 0.50, "fingerCount": 2, "isTwoFingersTogether": true, "twoFingerCenterX": 0.84, "twoFingerCenterY": 0.50 },
+        { "nowMs": 2400, "smoothX": 0.50, "smoothY": 0.80, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.50, "fourFingerCenterY": 0.80 },
+        { "nowMs": 2480, "smoothX": 0.50, "smoothY": 0.52, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.50, "fourFingerCenterY": 0.52 },
+        { "nowMs": 2560, "smoothX": 0.50, "smoothY": 0.22, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.50, "fourFingerCenterY": 0.22 },
+        { "nowMs": 3000, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 5, "isOpenPalmNeutral": true },
+        { "nowMs": 3900, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 5, "isOpenPalmNeutral": true }
+      ],
+      "expected": {
+        "gestures": [],
+        "clicksCount": 0,
+        "dragPhases": [],
+        "finalIsWandActive": false,
+        "finalIsWandDragging": false
+      }
+    },
+    {
+      "name": "four_fingers_swipe_and_blur_grace",
+      "config": {
+        "wandPointerMode": "OFF",
+        "frameWidth": 1280,
+        "frameHeight": 720,
+        "viewportWidth": 1280,
+        "viewportHeight": 720,
+        "sensitivity": 0.55,
+        "cooldownMs": 200,
+        "holdDurationMs": 340
+      },
+      "steps": [
+        { "nowMs": 1000, "smoothX": 0.30, "smoothY": 0.50, "fingerCount": 5, "isOpenPalmNeutral": true },
+        { "nowMs": 1260, "smoothX": 0.30, "smoothY": 0.50, "fingerCount": 5, "isOpenPalmNeutral": true },
+        { "nowMs": 1300, "smoothX": 0.30, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.28, "fourFingerCenterY": 0.42 },
+        { "nowMs": 1450, "smoothX": 0.30, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.285, "fourFingerCenterY": 0.42 },
+        { "nowMs": 1580, "smoothX": 0.31, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.29, "fourFingerCenterY": 0.42 },
+        { "nowMs": 1635, "smoothX": 0.40, "smoothY": 0.50, "palmSpan": 0.28, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.42, "fourFingerCenterY": 0.44 },
+        { "nowMs": 1685, "smoothX": 0.50, "smoothY": 0.50, "palmSpan": 0.28, "fingerCount": 3, "staticPose": "THREE_FINGERS", "isFourFingersNoThumb": false, "fourFingerCenterX": 0.54, "fourFingerCenterY": 0.45 },
+        { "nowMs": 1740, "smoothX": 0.58, "smoothY": 0.50, "palmSpan": 0.28, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.66, "fourFingerCenterY": 0.46 },
+        { "nowMs": 2700, "smoothX": 0.72, "smoothY": 0.50, "fingerCount": 5, "isOpenPalmNeutral": true },
+        { "nowMs": 2740, "smoothX": 0.70, "smoothY": 0.50, "fingerCount": 3, "staticPose": "THREE_FINGERS" },
+        { "nowMs": 2770, "smoothX": 0.68, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.72, "fourFingerCenterY": 0.42 },
+        { "nowMs": 2840, "smoothX": 0.54, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.54, "fourFingerCenterY": 0.42 },
+        { "nowMs": 2910, "smoothX": 0.40, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.36, "fourFingerCenterY": 0.42 }
+      ],
+      "expected": {
+        "gestures": ["SWIPE_RIGHT", "SWIPE_LEFT"],
+        "clicksCount": 0,
+        "dragPhases": [],
+        "finalIsWandActive": false,
+        "finalIsWandDragging": false
+      }
+    },
+    {
+      "name": "diagonal_motion_suppressed_and_four_finger_horizontal_swipe",
+      "config": {
+        "wandPointerMode": "OFF",
+        "frameWidth": 1280,
+        "frameHeight": 720,
+        "viewportWidth": 1280,
+        "viewportHeight": 720,
+        "sensitivity": 0.55,
+        "cooldownMs": 250,
+        "holdDurationMs": 340
+      },
+      "steps": [
+        { "nowMs": 1000, "smoothX": 0.25, "smoothY": 0.25, "fingerCount": 5, "isOpenPalmNeutral": true },
+        { "nowMs": 1260, "smoothX": 0.25, "smoothY": 0.25, "fingerCount": 5, "isOpenPalmNeutral": true },
+        { "nowMs": 1500, "smoothX": 0.25, "smoothY": 0.25, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.25, "fourFingerCenterY": 0.25 },
+        { "nowMs": 1560, "smoothX": 0.45, "smoothY": 0.45, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.45, "fourFingerCenterY": 0.45 },
+        { "nowMs": 1630, "smoothX": 0.65, "smoothY": 0.65, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.65, "fourFingerCenterY": 0.65 },
+        { "nowMs": 2600, "smoothX": 0.28, "smoothY": 0.45, "fingerCount": 5, "isOpenPalmNeutral": true },
+        { "nowMs": 2680, "smoothX": 0.28, "smoothY": 0.45, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.28, "fourFingerCenterY": 0.45 },
+        { "nowMs": 2755, "smoothX": 0.50, "smoothY": 0.45, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.50, "fourFingerCenterY": 0.45 },
+        { "nowMs": 2830, "smoothX": 0.72, "smoothY": 0.45, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.72, "fourFingerCenterY": 0.45 }
+      ],
+      "expected": {
+        "gestures": ["SWIPE_RIGHT"],
+        "clicksCount": 0,
+        "dragPhases": [],
+        "finalIsWandActive": false,
+        "finalIsWandDragging": false
+      }
+    },
+    {
+      "name": "peace_v_to_three_fingers_and_stale_frame_guard",
+      "config": {
+        "wandPointerMode": "OFF",
+        "frameWidth": 1280,
+        "frameHeight": 720,
+        "viewportWidth": 1280,
+        "viewportHeight": 720,
+        "sensitivity": 0.55,
+        "cooldownMs": 300,
+        "holdDurationMs": 340
+      },
+      "steps": [
+        { "nowMs": 1000, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 2, "staticPose": "PEACE_V", "isTwoFingerWand": true, "speed": 0.04 },
+        { "nowMs": 1240, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 2, "staticPose": "PEACE_V", "isTwoFingerWand": true, "speed": 0.04 },
+        { "nowMs": 1420, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 2, "staticPose": "PEACE_V", "isTwoFingerWand": true, "speed": 0.04 },
+        { "nowMs": 1600, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 2, "staticPose": "PEACE_V", "isTwoFingerWand": true, "speed": 0.04 },
+        { "nowMs": 1820, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 5, "isOpenPalmNeutral": true, "speed": 0.04 },
+        { "nowMs": 1920, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 3, "staticPose": "THREE_FINGERS", "speed": 0.04 },
+        { "nowMs": 2080, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 3, "staticPose": "THREE_FINGERS", "speed": 0.04 },
+        { "nowMs": 1200, "smoothX": 0.15, "smoothY": 0.85, "fingerCount": 0, "staticPose": "FIST_GRAB", "speed": 0.90 },
+        { "nowMs": 2280, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 3, "staticPose": "THREE_FINGERS", "speed": 0.04 },
+        { "nowMs": 2650, "smoothX": 0.30, "smoothY": 0.50, "fingerCount": 5, "isOpenPalmNeutral": true, "speed": 0.04 },
+        { "nowMs": 2720, "smoothX": 0.30, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.30, "fourFingerCenterY": 0.44 },
+        { "nowMs": 2800, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.50, "fourFingerCenterY": 0.44 },
+        { "nowMs": 2880, "smoothX": 0.72, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.72, "fourFingerCenterY": 0.44 }
+      ],
+      "expected": {
+        "gestures": ["PEACE_V", "THREE_FINGERS", "SWIPE_RIGHT"],
+        "clicksCount": 0,
+        "dragPhases": [],
+        "finalIsWandActive": false,
+        "finalIsWandDragging": false
+      }
+    },
+    {
+      "name": "four_finger_rebound_suppressed_then_second_swipe",
+      "config": {
+        "wandPointerMode": "OFF",
+        "frameWidth": 1280,
+        "frameHeight": 720,
+        "viewportWidth": 1280,
+        "viewportHeight": 720,
+        "sensitivity": 0.55,
+        "cooldownMs": 300,
+        "holdDurationMs": 340
+      },
+      "steps": [
+        { "nowMs": 1000, "smoothX": 0.72, "smoothY": 0.50, "fingerCount": 5, "isOpenPalmNeutral": true },
+        { "nowMs": 1260, "smoothX": 0.72, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.72, "fourFingerCenterY": 0.50 },
+        { "nowMs": 1340, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.50, "fourFingerCenterY": 0.50 },
+        { "nowMs": 1420, "smoothX": 0.26, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.26, "fourFingerCenterY": 0.50 },
+        { "nowMs": 1520, "smoothX": 0.30, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.30, "fourFingerCenterY": 0.50 },
+        { "nowMs": 1600, "smoothX": 0.52, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.52, "fourFingerCenterY": 0.50 },
+        { "nowMs": 1680, "smoothX": 0.74, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.74, "fourFingerCenterY": 0.50 },
+        { "nowMs": 2600, "smoothX": 0.28, "smoothY": 0.50, "fingerCount": 5, "isOpenPalmNeutral": true },
+        { "nowMs": 2680, "smoothX": 0.28, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.28, "fourFingerCenterY": 0.50 },
+        { "nowMs": 2760, "smoothX": 0.50, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.50, "fourFingerCenterY": 0.50 },
+        { "nowMs": 2840, "smoothX": 0.74, "smoothY": 0.50, "fingerCount": 4, "isFourFingersNoThumb": true, "fourFingerCenterX": 0.74, "fourFingerCenterY": 0.50 }
+      ],
+      "expected": {
+        "gestures": ["SWIPE_LEFT", "SWIPE_RIGHT"],
+        "clicksCount": 0,
+        "dragPhases": [],
+        "finalIsWandActive": false,
+        "finalIsWandDragging": false
+      }
+    }
+  ],
+  "wandDragInterruptionVectors": [
+    {
+      "name": "interrupt_with_wand_off",
+      "interruption": "WAND_OFF",
+      "config": {
+        "wandPointerMode": "ALWAYS_ON",
+        "frameWidth": 640,
+        "frameHeight": 480,
+        "viewportWidth": 1280,
+        "viewportHeight": 720,
+        "sensitivity": 0.55,
+        "cooldownMs": 550,
+        "holdDurationMs": 340
+      },
+      "steps": [
+        { "nowMs": 900, "smoothX": 0.65, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.65, "indexTipY": 0.45, "indexMcpX": 0.65, "indexMcpY": 0.56, "middleMcpX": 0.69, "middleMcpY": 0.56, "speed": 0.05 },
+        { "nowMs": 1020, "smoothX": 0.65, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.65, "indexTipY": 0.45, "indexMcpX": 0.65, "indexMcpY": 0.56, "middleMcpX": 0.69, "middleMcpY": 0.56, "speed": 0.05 },
+        { "nowMs": 1060, "smoothX": 0.65, "smoothY": 0.50, "fingerCount": 5, "isThumbExtended": true, "isOpenPalmNeutral": true, "indexTipX": 0.65, "indexTipY": 0.45, "indexMcpX": 0.65, "indexMcpY": 0.56, "middleMcpX": 0.69, "middleMcpY": 0.56, "speed": 0.05 },
+        { "nowMs": 1115, "smoothX": 0.65, "smoothY": 0.50, "fingerCount": 5, "isThumbExtended": true, "isOpenPalmNeutral": true, "indexTipX": 0.65, "indexTipY": 0.45, "indexMcpX": 0.65, "indexMcpY": 0.56, "middleMcpX": 0.69, "middleMcpY": 0.56, "speed": 0.05 },
+        { "nowMs": 1160, "smoothX": 0.45, "smoothY": 0.50, "fingerCount": 5, "isThumbExtended": true, "isOpenPalmNeutral": true, "indexTipX": 0.45, "indexTipY": 0.45, "indexMcpX": 0.45, "indexMcpY": 0.56, "middleMcpX": 0.49, "middleMcpY": 0.56, "speed": 0.80 }
+      ],
+      "expected": {
+        "gestures": [],
+        "clicksCount": 0,
+        "dragPhases": ["start", "move", "cancel"],
+        "finalIsWandActive": false,
+        "finalIsWandDragging": false
+      }
+    },
+    {
+      "name": "interrupt_with_soft_pause",
+      "interruption": "SOFT_PAUSE",
+      "config": {
+        "wandPointerMode": "ALWAYS_ON",
+        "frameWidth": 640,
+        "frameHeight": 480,
+        "viewportWidth": 1280,
+        "viewportHeight": 720,
+        "sensitivity": 0.55,
+        "cooldownMs": 550,
+        "holdDurationMs": 340
+      },
+      "steps": [
+        { "nowMs": 900, "smoothX": 0.65, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.65, "indexTipY": 0.45, "indexMcpX": 0.65, "indexMcpY": 0.56, "middleMcpX": 0.69, "middleMcpY": 0.56, "speed": 0.05 },
+        { "nowMs": 1020, "smoothX": 0.65, "smoothY": 0.50, "fingerCount": 1, "isOnlyIndexExtended": true, "indexTipX": 0.65, "indexTipY": 0.45, "indexMcpX": 0.65, "indexMcpY": 0.56, "middleMcpX": 0.69, "middleMcpY": 0.56, "speed": 0.05 },
+        { "nowMs": 1060, "smoothX": 0.65, "smoothY": 0.50, "fingerCount": 5, "isThumbExtended": true, "isOpenPalmNeutral": true, "indexTipX": 0.65, "indexTipY": 0.45, "indexMcpX": 0.65, "indexMcpY": 0.56, "middleMcpX": 0.69, "middleMcpY": 0.56, "speed": 0.05 },
+        { "nowMs": 1115, "smoothX": 0.65, "smoothY": 0.50, "fingerCount": 5, "isThumbExtended": true, "isOpenPalmNeutral": true, "indexTipX": 0.65, "indexTipY": 0.45, "indexMcpX": 0.65, "indexMcpY": 0.56, "middleMcpX": 0.69, "middleMcpY": 0.56, "speed": 0.05 },
+        { "nowMs": 1160, "smoothX": 0.45, "smoothY": 0.50, "fingerCount": 5, "isThumbExtended": true, "isOpenPalmNeutral": true, "indexTipX": 0.45, "indexTipY": 0.45, "indexMcpX": 0.45, "indexMcpY": 0.56, "middleMcpX": 0.49, "middleMcpY": 0.56, "speed": 0.80 }
+      ],
+      "expected": {
+        "gestures": [],
+        "clicksCount": 0,
+        "dragPhases": ["start", "move", "cancel"],
+        "finalIsWandActive": false,
+        "finalIsWandDragging": false
+      }
+    }
+  ],
+  "oneEuroVectors": [
+    {
+      "name": "steady_and_ramp_120hz",
+      "minCutoff": 1.65,
+      "beta": 9.5,
+      "dCutoff": 3.8,
+      "tolerance": 0.0002,
+      "samples": [
+        { "value": 0.50, "nowMs": 0, "expected": 0.50 },
+        { "value": 0.52, "nowMs": 16, "expected": 0.50663 },
+        { "value": 0.48, "nowMs": 32, "expected": 0.496779 },
+        { "value": 0.51, "nowMs": 48, "expected": 0.500251 },
+        { "value": 0.72, "nowMs": 64, "expected": 0.673916 },
+        { "value": 0.88, "nowMs": 72, "expected": 0.830064 }
+      ]
+    },
+    {
+      "name": "duplicate_and_out_of_order_timestamps",
+      "minCutoff": 1.4,
+      "beta": 3.5,
+      "dCutoff": 1.0,
+      "tolerance": 0.0002,
+      "samples": [
+        { "value": 0.50, "nowMs": 1000, "expected": 0.50 },
+        { "value": 0.58, "nowMs": 1016, "expected": 0.51853 },
+        { "value": 0.64, "nowMs": 1016, "expected": 0.553686 },
+        { "value": 0.68, "nowMs": 990, "expected": 0.593679 },
+        { "value": 0.70, "nowMs": 1040, "expected": 0.637058 },
+        { "value": 0.75, "nowMs": 1600, "expected": 0.730554 }
+      ]
+    },
+    {
+      "name": "stale_old_timestamps_discarded",
+      "minCutoff": 1.4,
+      "beta": 3.5,
+      "dCutoff": 1.0,
+      "tolerance": 0.0002,
+      "samples": [
+        { "value": 0.50, "nowMs": 1000, "expected": 0.50 },
+        { "value": 0.58, "nowMs": 1016, "expected": 0.51853 },
+        { "value": 0.95, "nowMs": 500, "expected": 0.51853 },
+        { "value": 0.12, "nowMs": 920, "expected": 0.51853 },
+        { "value": 0.64, "nowMs": 1032, "expected": 0.553686 }
+      ]
+    }
+  ]
+}

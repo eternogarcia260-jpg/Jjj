@@ -1,0 +1,163 @@
+<resources>
+    <string name="app_name">GestoCam</string>
+    <string name="accessibility_service_label">GestoCam — Control por Gestos</string>
+    <string name="accessibility_service_description">Permite que los 5 gestos de la mano ejecuten acciones (pasar página, volver atrás, menú principal y apps recientes) sin leer el contenido de tu pantalla.</string>
+    <string name="fgs_channel_name">Detector de Gestos Activo</string>
+    <string name="fgs_channel_desc">Notificación permanente mientras GestoCam detecta gestos de la mano en segundo plano.</string>
+    <string name="fgs_notification_title">GestoCam detector activo</string>
+    <string name="fgs_notification_text">Cámara frontal atenta a los gestos de tu mano.</string>
+    <string name="fgs_notification_no_accessibility">Falta conectar Accesibilidad — Toca para activar control en otras apps.</string>
+    <string name="fgs_notification_paused">Detector en pausa — Pulsa para reanudar.</string>
+    <string name="fgs_notification_screen_sleep">En pausa con la pantalla bloqueada.</string>
+    <string name="fgs_notification_camera_yielded">Cámara pausada por el sistema u otra app.</string>
+    <string name="fgs_notification_wand_active">Puntero varita activo — levanta el corazón para clicar o abre la palma para anclar el cursor y hacer scroll / deslizar pantallas.</string>
+    <string name="fgs_notification_wand_auto_ready">5 gestos activos · Apunta solo con el índice para usar el puntero.</string>
+    <string name="fgs_notification_wand_fixed_ready">Modo puntero fijo — mueve con el índice, levanta el corazón para clicar o abre la palma para anclar y navegar.</string>
+    <string name="fgs_action_wand_auto">Varita: Auto</string>
+    <string name="fgs_action_wand_fixed">Varita: Fija</string>
+    <string name="fgs_action_wand_off">Varita: No</string>
+    <string name="fgs_action_stop">Detener</string>
+    <string name="qs_tile_label">GestoCam</string>
+    <string name="qs_tile_active">Control activo</string>
+    <string name="qs_tile_inactive">En pausa</string>
+    <string name="error_bg_camera_start">No se pudo activar la cámara fuera de la app</string>
+
+    <!-- Common -->
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_download">Descargar</string>
+    <string name="action_use_mobile_data">Usar datos</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="action_activate">Activar</string>
+    <string name="action_reconnect">Reconectar</string>
+    <string name="action_go_to_settings">Ir a Ajustes</string>
+    <string name="action_open_settings">Abrir Ajustes</string>
+    <string name="action_app_battery_settings">Ajustes de app / Batería</string>
+    <string name="action_continue_anyway">Continuar igual</string>
+    <string name="action_media_only_background">Solo multimedia</string>
+
+    <!-- Model validation & download -->
+    <string name="error_model_too_large">El archivo pesa más de lo permitido (64 MB)</string>
+    <string name="error_model_incomplete">La descarga se cortó antes de terminar</string>
+    <string name="error_model_checksum_mismatch">El archivo descargado llegó dañado. Inténtalo de nuevo</string>
+
+    <!-- Detector Screen -->
+    <string name="dialog_accessibility_title">Activar control en otras apps</string>
+    <string name="dialog_accessibility_body">GestoCam necesita el permiso de Accesibilidad de Android solo para poder pulsar Atrás, Menú principal, Apps abiertas o pasar página cuando hagas un gesto con la mano.\n\nNo leemos contraseñas, mensajes ni qué app tienes abierta. En Ajustes, busca «GestoCam — Control por Gestos» y actívalo.\n\nEn móviles Xiaomi/MIUI: si instalaste el APK fuera de Play Store, abre Ajustes de la app → menú ⋮ → «Permitir ajustes restringidos» y pon Batería en «Sin restricciones» + «Inicio automático» para que no lo cierre al salir.</string>
+    <string name="dialog_accessibility_disconnected_body">El interruptor aparece activado en Ajustes, pero Android/MIUI desconectó o bloqueó el servicio en segundo plano.\n\nPara arreglarlo:\n1. Entra en Accesibilidad, desactiva y vuelve a activar «GestoCam — Control por Gestos».\n2. En Ajustes de la app, pon Batería en «Sin restricciones» y activa «Inicio automático».</string>
+    <string name="dialog_notification_denied_title">Notificación oculta</string>
+    <string name="dialog_notification_denied_body">Sin permiso de notificaciones no verás el aviso ni el botón rápido para parar la cámara desde la barra superior.\n\nPuedes activarlo en Ajustes o seguir sin aviso.</string>
+    <string name="detector_preparing_camera">Preparando cámara…</string>
+    <string name="detector_allow_camera">Permitir cámara</string>
+    <string name="detector_stop">Apagar</string>
+    <string name="detector_start">Empezar</string>
+    <string name="detector_resume">Reanudar</string>
+    <string name="detector_pause">Pausar</string>
+    <string name="bg_control_title">Usar fuera de la app</string>
+    <string name="bg_control_active_minimal">Activo en otras apps</string>
+    <string name="bg_control_missing_accessibility_warning">Cámara activa, pero falta activar Accesibilidad</string>
+    <string name="bg_control_idle">Sigue activo al abrir otras apps</string>
+    <string name="bg_control_requires_accessibility">Activa Accesibilidad en Autorización para otras apps</string>
+    <string name="neural_21p_title">Modelo de IA</string>
+    <string name="neural_21p_downloading">Descargando (%1$d%%)…</string>
+    <string name="neural_21p_waiting_wifi">Esperando Wi-Fi para descargar (7,8 MB)</string>
+    <string name="neural_21p_preparing">Detección de 21 puntos (7,8 MB)</string>
+    <string name="wifi_only_download_title">Solo descargar con Wi-Fi</string>
+    <string name="wifi_only_download_desc">Evita usar datos móviles al descargar los modelos de IA</string>
+    <string name="accessibility_missing_title">Accesibilidad</string>
+    <string name="accessibility_missing_desc">Permite pulsar, ir atrás y deslizar en otras apps</string>
+    <string name="accessibility_disconnected_title">Accesibilidad desconectada</string>
+    <string name="accessibility_disconnected_desc">Reconéctala en Accesibilidad y pon Batería «Sin restricciones»</string>
+    <string name="gesture_guide_title">Gestos rápidos</string>
+    <string name="gesture_guide_subtitle">Palma abierta = reposo seguro</string>
+
+    <!-- HUD -->
+    <string name="hud_camera_required">Necesitamos acceso a la cámara</string>
+    <string name="hud_standby_title">Cámara apagada</string>
+    <string name="hud_camera_required_desc">Permite el uso de la cámara frontal para reconocer tu mano.</string>
+    <string name="hud_standby_desc">Pulsa «Empezar» y levanta la mano frente a la cámara.</string>
+    <string name="hud_stage_paused">APAGADO</string>
+    <string name="hud_stage_soft_paused">EN PAUSA</string>
+    <string name="hud_stage_background_short">FUERA DE APP</string>
+    <string name="hud_stage_ready">LISTO</string>
+    <string name="hud_status_silenced">Pausado</string>
+    <string name="hud_status_imu_stabilizing">Estabilizando</string>
+    <string name="hud_status_hand_visible">Mano visible</string>
+    <string name="hud_status_searching_hand">Buscando mano</string>
+    <string name="hud_status_wand_active">Varita activa</string>
+    <string name="hud_status_wand_locked">Clic (2 dedos)…</string>
+    <string name="hud_status_wand_dragging">Anclado: scroll / ← →</string>
+    <string name="hud_status_wand_arming">Activando varita…</string>
+    <string name="wand_card_title">Modo de control</string>
+    <string name="wand_mode_auto_short">Automático</string>
+    <string name="wand_mode_fixed_short">Solo puntero</string>
+    <string name="wand_mode_off_short">Solo gestos</string>
+
+    <!-- Authorization, Guide, Diagnostics & Service strings -->
+    <string name="camera_perm_title">Cámara</string>
+    <string name="camera_perm_granted_desc">Permiso concedido</string>
+    <string name="camera_perm_needed_desc">Necesaria para ver tu mano</string>
+    <string name="status_permitted">Permitido</string>
+    <string name="status_active">Activo</string>
+    <string name="status_ready">Listo</string>
+    <string name="action_allow">Permitir</string>
+    <string name="accessibility_active_desc">Activo en otras apps</string>
+    <string name="notifications_title">Notificaciones</string>
+    <string name="notifications_active_desc">Avisos activos al salir</string>
+    <string name="notifications_needed_desc">Aviso rápido al usar fuera de la app</string>
+    <string name="neural_21p_ready_desc">Detección de mano lista</string>
+    <string name="engine_diag_title">Motor de inferencia</string>
+    <string name="engine_diag_standby">En espera</string>
+    <string name="engine_diag_fps_desc">%1$d FPS · %2$d desc.</string>
+    <string name="engine_diag_session_summary">%1$d:%2$02d · %3$d fr · máx %4$.1f ms</string>
+    <string name="engine_diag_session_empty">Sin muestras en esta sesión</string>
+    <string name="engine_diag_degraded">Degradación ×%1$.1f</string>
+    <string name="hud_banner_wand_click">Clic con varita</string>
+    <string name="guide_wand_title">Puntero con el índice</string>
+    <string name="guide_wand_subtitle">En Automático o Solo puntero</string>
+    <string name="guide_wand_1finger_title">1 dedo</string>
+    <string name="guide_wand_1finger_desc">Mueve el puntero</string>
+    <string name="guide_wand_2fingers_title">2 dedos</string>
+    <string name="guide_wand_2fingers_desc">Clic rápido</string>
+    <string name="guide_wand_palm_title">Palma abierta</string>
+    <string name="guide_wand_palm_desc">Ancla el cursor: scroll y ← →</string>
+    <string name="guide_modes_title">Modos</string>
+    <string name="guide_mode_auto_desc">Usa los 5 gestos; apunta con el índice para usar el puntero (palma abierta para anclar y deslizar) y vuelve tras 1 s sin apuntar o al cerrar el puño.</string>
+    <string name="guide_mode_fixed_desc">Mantiene el puntero activo siempre que vea tu mano y pausa los 5 gestos.</string>
+    <string name="guide_mode_off_desc">Usa únicamente los 5 gestos rápidos sin mostrar puntero.</string>
+    <string name="guide_mode_bg_desc">Mantiene el detector activo al abrir otras apps.</string>
+    <string name="error_fgs_camera_permission">Permiso de cámara requerido para iniciar en segundo plano</string>
+    <string name="error_fgs_camera_start">No se pudo iniciar la cámara en segundo plano</string>
+    <string name="error_fgs_camera_revoked">Permiso de cámara revocado</string>
+
+    <!-- Offline Voice Control (Vosk) -->
+    <string name="voice_perm_title">Micrófono</string>
+    <string name="voice_perm_granted_desc">Permiso concedido</string>
+    <string name="voice_perm_needed_desc">Necesario para comandos de voz offline</string>
+    <string name="voice_model_title">Modelo de voz Vosk (ES)</string>
+    <string name="voice_model_ready_desc">Reconocimiento en español offline listo</string>
+    <string name="voice_model_preparing">Modelo español offline (~39 MB)</string>
+    <string name="voice_model_downloading">Descargando voz (%1$d%%)…</string>
+    <string name="voice_model_waiting_wifi">Esperando Wi-Fi para voz (39 MB)</string>
+    <string name="voice_control_title">Control por voz offline</string>
+    <string name="voice_control_active_desc">Activo a la vez que los gestos (abre apps y navega)</string>
+    <string name="voice_control_guarded_desc">Vídeo en altavoz: di «gesto» antes del comando</string>
+    <string name="voice_control_standby_desc">Simultáneo: se activará al iniciar el detector</string>
+    <string name="voice_control_idle_desc">Funciona a la vez que los gestos (apps y navegación offline)</string>
+    <string name="voice_control_ready_idle_desc">Voz offline lista · Actívalo para usarlo con los gestos</string>
+    <string name="voice_control_missing_mic_desc">Falta conceder permiso de micrófono</string>
+    <string name="voice_control_missing_model_desc">Modelo Vosk pendiente de descarga</string>
+    <string name="voice_quick_button_label">Voz</string>
+    <string name="voice_quick_button_on">Voz activa</string>
+    <string name="voice_quick_button_downloading">Voz %1$d%%</string>
+    <string name="voice_protection_mode_title">Escudo frente a vídeos</string>
+    <string name="guide_voice_title">Control por voz (Vosk)</string>
+    <string name="guide_voice_subtitle">100% offline · Anti-vídeos</string>
+    <string name="guide_voice_open_title">Abrir aplicaciones</string>
+    <string name="guide_voice_open_desc">«Abre YouTube», «Abrir WhatsApp», «Abre Cámara»</string>
+    <string name="guide_voice_nav_title">Navegación y control</string>
+    <string name="guide_voice_nav_desc">«Ir atrás», «Menú principal», «Apps abiertas», «Bajar página», «Subir volumen»</string>
+    <string name="guide_voice_guard_title">Si suena un vídeo en altavoz</string>
+    <string name="guide_voice_guard_desc">El escudo anti-vídeos se activa solo: di «gesto» antes (ej. «gesto ir atrás», «gesto abre YouTube»). Con auriculares es directo.</string>
+    <string name="fgs_notification_voice_suffix"> · Voz activa</string>
+    <string name="fgs_notification_voice_guarded_suffix"> · Voz (di «gesto»)</string>
+</resources>
